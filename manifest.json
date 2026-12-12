@@ -1,0 +1,9 @@
+{
+  "name": "Wave Console",
+  "short_name": "Wave",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#101a33",
+  "theme_color": "#101a33"
+}
